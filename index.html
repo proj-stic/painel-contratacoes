@@ -159,7 +159,7 @@
       <a class="pdf-btn" href="Painel_Contratacoes_STIC.pdf" target="_blank" rel="noopener" title="Abrir versão em PDF">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
       </a>
-      <div class="sync-pill"><span class="dot"></span><span id="syncLabel">Status em 04/12/2026 - 00:45</span></div>
+      <div class="sync-pill"><span class="dot"></span><span id="syncLabel">Status em 08/12/2026 - 23:25</span></div>
     </div>
   </div>
   <div class="stat-row" id="statRow"></div>
@@ -177,6 +177,51 @@ const SEI_BASE = "https://sistemas.tjes.jus.br/sei/controlador.php?acao=procedim
 
 const DEFAULTS = [
  {
+  "id": "contratacao-pacote-autodesk",
+  "mod": "Licitação",
+  "nome": "Contratação Pacote Autodesk",
+  "resumo": "Licenças Autodesk AEC Collection para a Engenharia",
+  "sei": "7011473-54.2026.8.08.0000",
+  "idProc": "3681583",
+  "local": "STIC",
+  "fonte": "Próprio",
+  "responsavel": "Amina Moreira",
+  "badge": "Aceite e autorização",
+  "progresso": 35,
+  "status": "Foram enviados os pedidos de adesão à ata para comprar as licenças de software de engenharia. Agora o fornecedor precisa aceitar e o órgão dono da ata precisa autorizar.",
+  "data": "08/12/2026 - 18:08"
+ },
+ {
+  "id": "prorrogacao-outsourcing-impressao",
+  "mod": "Outros processos",
+  "nome": "Prorrogação Outsourcing Impressão",
+  "resumo": "Prorrogação excepcional do contrato de impressão vigente",
+  "sei": "7000355-62.2018.8.08.0000",
+  "idProc": "7263",
+  "local": "Sec. Finanças",
+  "fonte": "Próprio",
+  "responsavel": "Eduardo Leal",
+  "badge": "Empenho emitido",
+  "progresso": 95,
+  "status": "O empenho que complementa o orçamento do serviço de impressão foi emitido e assinado. O serviço segue com cobertura para o ano.",
+  "data": "07/12/2026 - 09:23"
+ },
+ {
+  "id": "soc",
+  "mod": "Licitação",
+  "nome": "SOC",
+  "resumo": "Centro de Operações de Segurança",
+  "sei": "7006364-93.2025.8.08.0000",
+  "idProc": "2875391",
+  "local": "UCP",
+  "fonte": "BID",
+  "responsavel": "Robson Limaverde",
+  "badge": "Análise da defesa",
+  "progresso": 82,
+  "status": "A empresa vencedora teve prazo para se defender do parecer técnico e entregou documentos. Agora a área técnica analisa essa defesa para o Pregoeiro decidir.",
+  "data": "04/12/2026 - 16:00"
+ },
+ {
   "id": "cabeamento-estruturado-2-etapa",
   "mod": "Licitação",
   "nome": "Cabeamento Estruturado - 2ª Etapa",
@@ -190,36 +235,6 @@ const DEFAULTS = [
   "progresso": 99,
   "status": "O empenho foi emitido, os gestores e fiscais foram designados e a autorização foi dada para divulgar o contrato de cabeamento por outro meio oficial, já que não foi possível publicar no portal nacional. Falta publicar e iniciar a execução.",
   "data": "04/12/2026 - 00:23"
- },
- {
-  "id": "soc",
-  "mod": "Licitação",
-  "nome": "SOC",
-  "resumo": "Centro de Operações de Segurança",
-  "sei": "7006364-93.2025.8.08.0000",
-  "idProc": "2875391",
-  "local": "Equipe de Pregão",
-  "fonte": "BID",
-  "responsavel": "Robson Limaverde",
-  "badge": "Julgamento dos recursos",
-  "progresso": 82,
-  "status": "A área técnica enviou à Equipe de Pregão, dentro do prazo, as análises dos três recursos da contratação do SOC. Agora o Pregoeiro e a autoridade competente decidem os recursos.",
-  "data": "03/12/2026 - 13:22"
- },
- {
-  "id": "prorrogacao-outsourcing-impressao",
-  "mod": "Outros processos",
-  "nome": "Prorrogação Outsourcing Impressão",
-  "resumo": "Prorrogação excepcional do contrato de impressão vigente",
-  "sei": "7000355-62.2018.8.08.0000",
-  "idProc": "7263",
-  "local": "STIC",
-  "fonte": "Próprio",
-  "responsavel": "Eduardo Leal",
-  "badge": "Autorização do empenho",
-  "progresso": 85,
-  "status": "O orçamento extra para o serviço de impressão foi reservado. O pedido de empenho seguiu para autorização superior.",
-  "data": "01/12/2026 - 15:55"
  },
  {
   "id": "aquisicao-de-computadores",
@@ -297,21 +312,6 @@ const DEFAULTS = [
   "data": "23/11/2026 - 14:17"
  },
  {
-  "id": "contratacao-pacote-autodesk",
-  "mod": "Licitação",
-  "nome": "Contratação Pacote Autodesk",
-  "resumo": "Licenças Autodesk AEC Collection para a Engenharia",
-  "sei": "7011473-54.2026.8.08.0000",
-  "idProc": "3681583",
-  "local": "Coordenadoria de Projetos",
-  "fonte": "Próprio",
-  "responsavel": "Amina Moreira",
-  "badge": "ETP em elaboração",
-  "progresso": 15,
-  "status": "A equipe de planejamento da compra das licenças de software de engenharia foi designada. Agora começam os estudos e o termo de referência.",
-  "data": "12/11/2026 - 10:54"
- },
- {
   "id": "link-de-internet",
   "mod": "Adesão ARP",
   "nome": "Link de Internet",
@@ -323,8 +323,8 @@ const DEFAULTS = [
   "responsavel": "Robson Limaverde",
   "badge": "Cadastro dos contratos",
   "progresso": 98,
-  "status": "Os resumos dos contratos foram publicados no Diário. Agora os gestores precisam cadastrar os contratos no sistema para que apareçam no Portal da Transparência.",
-  "data": "06/11/2026 - 14:59"
+  "status": "Como não foi possível publicar no portal nacional, os contratos de links de internet foram autorizados a ser divulgados por outro meio oficial. Agora os gestores precisam cadastrar os contratos no sistema interno para que apareçam no Portal da Transparência.",
+  "data": "10/11/2026 - 14:23"
  },
  {
   "id": "hospedagem-em-colocation",
